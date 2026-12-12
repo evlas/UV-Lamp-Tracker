@@ -1,0 +1,7 @@
+{
+  "name": "UV Lamp Tracker",
+  "render_readme": true,
+  "homeassistant": "2024.1.0",
+  "zip_release": true,
+  "filename": "sterilizzatore.zip"
+}

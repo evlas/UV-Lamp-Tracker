@@ -1,0 +1,81 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "UV Lamp Tracker - UV Sterilizer",
+        "description": "Select the smart plug switch controlling the UV sterilizer and configure maintenance thresholds.",
+        "data": {
+          "switch_entity": "Source Switch Entity",
+          "ore_soglia_manutenzione": "Maintenance Threshold (operating hours)",
+          "giorni_soglia_manutenzione": "Maintenance Threshold (days since last reset, 0 = disabled)",
+          "last_reset_date": "Last Reset / Lamp Replacement Date",
+          "notify_enabled": "Enable automatic alarm notifications",
+          "telegram_chat_id": "Telegram Chat ID (optional, e.g. 686487086)",
+          "notification_cooldown_hours": "Notification anti-spam cooldown (hours)"
+        }
+      }
+    },
+    "error": {
+      "invalid_entity": "Please select a valid switch entity."
+    },
+    "abort": {
+      "already_configured": "This switch is already configured in UV Lamp Tracker."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "UV Sterilizer Options",
+        "description": "Update source switch, maintenance thresholds, and notification settings.",
+        "data": {
+          "switch_entity": "Source Switch Entity",
+          "ore_soglia_manutenzione": "Maintenance Threshold (hours)",
+          "giorni_soglia_manutenzione": "Maintenance Threshold (days, 0 = disabled)",
+          "notify_enabled": "Enable automatic alarm notifications",
+          "telegram_chat_id": "Telegram Chat ID (optional)",
+          "notification_cooldown_hours": "Notification anti-spam cooldown (hours)",
+          "reset_on_save": "Reset operating hours and set last reset to today on save"
+        }
+      }
+    },
+    "error": {
+      "invalid_entity": "Please select a valid switch entity."
+    }
+  },
+  "entity": {
+    "switch": {
+      "main": {
+        "name": "Sterilizer"
+      }
+    },
+    "sensor": {
+      "operating_hours": {
+        "name": "Operating hours"
+      },
+      "remaining_hours": {
+        "name": "Remaining maintenance hours"
+      },
+      "days_since_reset": {
+        "name": "Days since last reset"
+      }
+    },
+    "binary_sensor": {
+      "maintenance_due": {
+        "name": "Maintenance due"
+      },
+      "lamp_alarm": {
+        "name": "Lamp alarm"
+      }
+    },
+    "button": {
+      "reset_maintenance": {
+        "name": "Reset maintenance"
+      }
+    },
+    "date": {
+      "last_reset": {
+        "name": "Last maintenance reset"
+      }
+    }
+  }
+}

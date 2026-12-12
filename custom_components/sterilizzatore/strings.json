@@ -1,0 +1,81 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "UV Lamp Tracker - Sterilizzatore",
+        "description": "Seleziona la presa intelligente che alimenta lo sterilizzatore UV e imposta le soglie di manutenzione.",
+        "data": {
+          "switch_entity": "Presa / Interruttore sorgente",
+          "ore_soglia_manutenzione": "Soglia manutenzione (ore di funzionamento)",
+          "giorni_soglia_manutenzione": "Soglia manutenzione (giorni dall'ultimo reset, 0 = disabilitato)",
+          "last_reset_date": "Data ultimo reset / cambio lampada",
+          "notify_enabled": "Abilita notifiche automatiche allarmi",
+          "telegram_chat_id": "Chat ID Telegram (opzionale, es. 686487086)",
+          "notification_cooldown_hours": "Cooldown antispam notifiche (ore)"
+        }
+      }
+    },
+    "error": {
+      "invalid_entity": "Seleziona un'entità switch valida."
+    },
+    "abort": {
+      "already_configured": "Questa presa è già configurata in UV Lamp Tracker."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opzioni Sterilizzatore UV",
+        "description": "Modifica la presa sorgente, le soglie di manutenzione e le impostazioni di notifica.",
+        "data": {
+          "switch_entity": "Presa / Interruttore sorgente",
+          "ore_soglia_manutenzione": "Soglia manutenzione (ore)",
+          "giorni_soglia_manutenzione": "Soglia manutenzione (giorni, 0 = disabilitato)",
+          "notify_enabled": "Abilita notifiche automatiche allarmi",
+          "telegram_chat_id": "Chat ID Telegram (opzionale)",
+          "notification_cooldown_hours": "Cooldown antispam notifiche (ore)",
+          "reset_on_save": "Azzera contatore ore e imposta reset a oggi al salvataggio"
+        }
+      }
+    },
+    "error": {
+      "invalid_entity": "Seleziona un'entità switch valida."
+    }
+  },
+  "entity": {
+    "switch": {
+      "main": {
+        "name": "Sterilizzatore"
+      }
+    },
+    "sensor": {
+      "operating_hours": {
+        "name": "Ore funzionamento"
+      },
+      "remaining_hours": {
+        "name": "Ore residue manutenzione"
+      },
+      "days_since_reset": {
+        "name": "Giorni dall'ultimo reset"
+      }
+    },
+    "binary_sensor": {
+      "maintenance_due": {
+        "name": "Manutenzione scaduta"
+      },
+      "lamp_alarm": {
+        "name": "Allarme lampada esaurita"
+      }
+    },
+    "button": {
+      "reset_maintenance": {
+        "name": "Reset manutenzione"
+      }
+    },
+    "date": {
+      "last_reset": {
+        "name": "Ultimo reset manutenzione"
+      }
+    }
+  }
+}
