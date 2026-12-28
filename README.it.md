@@ -58,3 +58,9 @@ Integrazione personalizzata per **Home Assistant** (`sterilizzatore`) per tracci
 ## Licenza
 
 Distribuito sotto licenza GNU General Public License v3.0 (GPLv3). Consulta il file [LICENSE](LICENSE) per ulteriori dettagli.
+
+---
+
+## 🙏 Crediti
+
+Questo progetto è stato creato con il supporto di **Antigravity** (Google DeepMind).

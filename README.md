@@ -58,3 +58,9 @@ Custom Home Assistant integration (`sterilizzatore`) to track UV sterilizer lamp
 ## License
 
 Released under [GNU General Public License v3.0](LICENSE).
+
+---
+
+## 🙏 Credits
+
+This project was created with the support of **Antigravity** (Google DeepMind).
